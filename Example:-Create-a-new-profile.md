@@ -1,6 +1,6 @@
 ```php
 use Highline\MultiLogin\MultiLogin;
-use Highline\MultiLogin\Model\Profile;
+use Highline\MultiLogin\Model\V2\Profile;
 
 MultiLogin::setToken('yourtoken');
 
